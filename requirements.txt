@@ -1,0 +1,13 @@
+# Requirements for a Flask API connecting to MSSQL
+# Use `pyodbc` (with ODBC Driver for SQL Server) or `pymssql` as an alternative
+Flask>=2.2
+Flask-Cors>=3.0
+python-dotenv>=1.0
+SQLAlchemy>=1.4
+Flask-SQLAlchemy>=3.1.1
+
+# Optional: alternative DB driver
+# pymssql>=2.2
+
+# Helpful extras
+marshmallow>=3.0
